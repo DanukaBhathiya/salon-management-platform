@@ -1,0 +1,12 @@
+{
+  "name": "salon-frontend",
+  "private": true,
+  "workspaces": ["salon-web"],
+  "engines": { "node": ">=26" },
+  "scripts": {
+    "dev": "npm run dev -w salon-web",
+    "build": "npm run build --workspaces",
+    "lint": "npm run lint --workspaces",
+    "test": "npm run test --workspaces"
+  }
+}
